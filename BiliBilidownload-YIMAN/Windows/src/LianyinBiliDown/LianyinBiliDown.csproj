@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <ApplicationIcon>..\..\resources\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AssemblyName>LianyinBiliDown</AssemblyName>
+    <RootNamespace>LianyinBiliDown</RootNamespace>
+    <Version>1.3.0</Version>
+    <FileVersion>1.3.0.0</FileVersion>
+    <AssemblyVersion>1.3.0.0</AssemblyVersion>
+    <Product>涟音 BiliDown</Product>
+    <Company>ManYi（LuLu）</Company>
+    <Authors>ManYi（LuLu）</Authors>
+    <Copyright>© 2026 ManYi（LuLu）</Copyright>
+    <Description>支持 4K、Hi-Res、番剧与电影的哔哩哔哩视频下载器</Description>
+    <NeutralLanguage>zh-Hans</NeutralLanguage>
+    <SatelliteResourceLanguages>zh-Hans</SatelliteResourceLanguages>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <AutoScaleMode>None</AutoScaleMode>
+    <ApplicationHighDpiMode>DpiUnawareGdiScaled</ApplicationHighDpiMode>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Microsoft.Web.WebView2.Core">
+      <HintPath>..\..\lib\WebView2\Microsoft.Web.WebView2.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.WinForms">
+      <HintPath>..\..\lib\WebView2\Microsoft.Web.WebView2.WinForms.dll</HintPath>
+    </Reference>
+    <None Include="..\..\lib\WebView2\WebView2Loader.dll" Link="WebView2Loader.dll" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\docs\用户协议与免责声明.md" LogicalName="LianyinBiliDown.Docs.Agreement.md" />
+    <EmbeddedResource Include="..\..\docs\更新日志.md" LogicalName="LianyinBiliDown.Docs.Changelog.md" />
+    <EmbeddedResource Include="..\..\docs\第三方开源许可.md" LogicalName="LianyinBiliDown.Docs.ThirdParty.md" />
+    <EmbeddedResource Include="..\..\docs\README.md" LogicalName="LianyinBiliDown.Docs.Readme.md" />
+  </ItemGroup>
+</Project>

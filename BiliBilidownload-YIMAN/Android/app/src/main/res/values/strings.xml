@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">涟音 BiliDown</string>
+    <string name="author">ManYi（LuLu）</string>
+    <string name="email">womanyi2023@outlook.com</string>
+    <string name="version">v1.2.1</string>
+    <string name="nav_download">下载</string>
+    <string name="nav_tasks">任务</string>
+    <string name="nav_library">稍后再看</string>
+    <string name="nav_settings">设置</string>
+    <string name="nav_about">关于</string>
+</resources>

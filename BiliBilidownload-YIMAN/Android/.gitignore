@@ -1,0 +1,25 @@
+# Gradle 构建产物与缓存
+.gradle/
+build/
+app/build/
+**/build/
+.cxx/
+captures/
+dist/
+*.log
+
+# 本地环境与签名（绝不提交）
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# IDE / 系统文件
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
